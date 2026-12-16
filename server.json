@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/fundpulse-x402",
+  "description": "Zero-key SEC EDGAR Form 13F-HR institutional whale holdings, QoQ deltas & fund crowding MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/fundpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fundpulse.psyverse.fun/mcp"
+    }
+  ]
+}

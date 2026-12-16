@@ -1,0 +1,26 @@
+{
+  "name": "fundpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key SEC EDGAR Form 13F-HR institutional whale holdings, QoQ position deltas, and multi-fund crowding consensus for AI agents via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "fundpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "sec-edgar",
+    "13f-hr",
+    "hedge-funds",
+    "institutional-holdings",
+    "berkshire-hathaway",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
