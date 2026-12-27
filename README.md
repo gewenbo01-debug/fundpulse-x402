@@ -1,4 +1,6 @@
 # FundPulse x402
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-fundpulse-x402-b0455ae1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-fundpulse-x402-b0455ae1)
+
 
 Zero-API-key **SEC EDGAR Form 13F-HR** institutional whale portfolio consolidator, Quarter-over-Quarter (`NEW_BUY` / `INCREASED` / `TRIMMED` / `SOLD_OUT`) diff engine, and multi-fund crowding consensus radar for AI agents and equity researchers via **Base USDC x402** and **MCP**.
 
